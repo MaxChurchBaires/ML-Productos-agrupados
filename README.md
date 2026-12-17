@@ -2,7 +2,7 @@
 
 Propuesta conceptual para mejorar la experiencia de compra en Mercado Libre: que la búsqueda muestre primero los **productos distintos** y recién después las **ofertas** de cada vendedor.
 
-**[Ver el prototipo navegable](https://TU-USUARIO.github.io/ML-Productos-agrupados/)**
+**[Ver el prototipo navegable](https://maxchurchbaires.github.io/ML-Productos-agrupados/)**
 
 > Prototipo conceptual independiente, sin relación oficial con Mercado Libre. Las marcas, los modelos, los vendedores y los precios son ficticios.
 
